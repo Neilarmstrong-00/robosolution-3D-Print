@@ -495,7 +495,7 @@ function ContactFormContent() {
               {submitStatus === "error" && (
                 <div className="flex items-center text-red-400 text-sm mt-2">
                   <AlertCircle className="w-4 h-4 mr-2" />
-                  Something went wrong. Please ensure your files are not too large or try again later.
+                  Something went wrong. Please check your connection or contact us directly.
                 </div>
               )}
 
